@@ -1,0 +1,55 @@
+{
+ "slug": "sayum-southern-island-grill",
+ "biz": "SaYum Southern Island Grill",
+ "matched_name": "SaYum Jamaican Food",
+ "matched_addr": "\"0x89ae9e0f0cf300bb:0x3c881f827a3b951e\", \"SaYum Jamaican Food\", null, [\"Jamaican restaurant\"], null, null, null, null, \"SaYum Jamaican Food, 408 Nash St, Wilson, NC 27893\", null, null, null, null, null, null, [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, [[[1], \"Favorites\", null, 1, null, null, null, null, null, null, null, \"2ahUKEwjM-PzxlbiYAxX7AIAAHdrwLewQwaQDKAB6BAgLEB8\"], [[2], \"Want to go\", null, 1, null, null, null, null, null, null, null, \"2ahUKEwjM-PzxlbiYAxX7AIAAHdrwLewQwaQDKAF6BAgLECA\"], [[7], \"Travel plans\", null, 1, null, null, null, null, null, null, null, \"2ahUKEwjM-PzxlbiYAxX7AIAAHdrwLewQwaQDKAJ6BAgLECE\"], [[4], \"S",
+ "fid": "0x89ae9e0f0cf300bb:0x3c881f827a3b951e",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-03T13:23:22-0800",
+ "count": 6,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "bytes": 235897,
+   "w": 900,
+   "h": 675,
+   "sha256": "ec2aa2edf6799e74"
+  },
+  {
+   "file": "photo-2.jpg",
+   "bytes": 76951,
+   "w": 900,
+   "h": 675,
+   "sha256": "ad9c5806fa00c9f2"
+  },
+  {
+   "file": "photo-3.jpg",
+   "bytes": 208995,
+   "w": 900,
+   "h": 675,
+   "sha256": "103fa5620cde6944"
+  },
+  {
+   "file": "photo-4.jpg",
+   "bytes": 214706,
+   "w": 900,
+   "h": 675,
+   "sha256": "fe9c2905a0361f47"
+  },
+  {
+   "file": "photo-5.jpg",
+   "bytes": 232417,
+   "w": 900,
+   "h": 675,
+   "sha256": "b21f9af8b523f1f9"
+  },
+  {
+   "file": "photo-6.jpg",
+   "bytes": 87787,
+   "w": 900,
+   "h": 675,
+   "sha256": "93db8b8ecb804cb6"
+  }
+ ],
+ "photos_available_on_listing": 10
+}
